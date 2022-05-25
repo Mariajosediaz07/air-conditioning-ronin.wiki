@@ -1,0 +1,9 @@
+ WELCOME TO THE air conditioning RONIN
+
+INTEGRANTES:
+
+.JUAN MANUELOPEZ
+
+.MARIA JOSE DIAZ
+
+    8.1
