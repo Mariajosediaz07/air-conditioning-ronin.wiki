@@ -1,1 +1,1 @@
-debido a que últimamente hace mucho calor hemos tomado la decision  de crear algo  que solucione los problemas ya que los ventiladores no son tan efectivos hemos decidido crear un aire acondicionado que solucione dichos problemas 
+Debido a que últimamente hace mucho calor hemos tomado la decision  de crear algo  que solucione los problemas ya que los ventiladores no son tan efectivos hemos decidido crear un aire acondicionado que solucione dichos problemas 
